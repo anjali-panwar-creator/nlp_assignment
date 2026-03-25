@@ -1,0 +1,46 @@
+entity,entity_type,mention_count
+Intel,ORG,123
+US,GPE,11
+India,GPE,10
+TSMC,ORG,6
+Apple,ORG,6
+Nvidia,GPE,5
+Lenovo,ORG,4
+New Albany,ORG,4
+NX Group,ORG,4
+AI,ORG,4
+Vietnam,GPE,4
+Tata & Intel,ORG,4
+AMD,ORG,2
+Tata Electronics,ORG,2
+Tata,ORG,2
+Tata Group,ORG,2
+Taiwan,GPE,2
+Columbus Dispatch,ORG,2
+China,GPE,2
+Ex-Intel,ORG,2
+Foundry,PRODUCT,2
+Building India's,ORG,2
+CPU,ORG,2
+Production Puzzle,ORG,2
+TSMC & Intel,ORG,2
+Panther Lake,ORG,2
+Nvidia's,ORG,2
+Missing AI Customers,ORG,2
+Lutnick,GPE,2
+Veolia,GPE,2
+Samsung,ORG,2
+SoftBank,ORG,2
+AI Supply Constraints,ORG,1
+EPIC Supplier Award nipponexpress-holdings.com,ORG,1
+Boost Indian Chipmaking,ORG,1
+AI,GPE,1
+Hardware,PRODUCT,1
+Nvidia,ORG,1
+Newsroom,PRODUCT,1
+New Way,LOC,1
+Leadership Business,ORG,1
+Leadership,PRODUCT,1
+Supply Chain Challenges,ORG,1
+Q4,PRODUCT,1
+Silicon Supply Chain,ORG,1
